@@ -1,6 +1,11 @@
 # Merhaba, ben Mahmut Elmaoğlu
 
-Bilgisayar mühendisliği öğrencisiyim. Java, C ve C++ ile çalışıyorum. Burada algoritma dersinde ele aldığım problemleri, kaynak kodları ve deneyebileceğin örneklerle paylaşıyorum.
+Bilgisayar mühendisliği öğrencisiyim. Java, C ve C++ ile çalışıyorum. Burada komut satırında kullanabileceğin araçları ve algoritma dersindeki C çalışmalarımı paylaşıyorum.
+
+## Komut satırında kullanabileceğin araçlar
+
+- **[Not ortalaması hesaplayıcı](https://github.com/mahmut-elmaoglu/komut-satiri-araclari/tree/main/not-ortalamasi)** · Java. Derslerini, kredilerini ve notlarını bir tabloya yazıp dönem ortalamanı 100 üzerinden hesaplayabilirsin.
+- **[Klasör kullanım raporu](https://github.com/mahmut-elmaoglu/komut-satiri-araclari/tree/main/klasor-raporu)** · C++17. Bir klasörde hangi dosya türlerinin en çok yer kapladığını görebilirsin.
 
 ## Bir örnek: Labirentten çıkış
 

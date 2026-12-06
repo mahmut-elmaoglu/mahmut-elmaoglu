@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "propcheck"
+version = "1.0.0"
+name = "PropCheck"
+tagline = "Audit mesh assets before exporting"
+maintainer = "Mahmut Elmaoğlu"
+type = "add-on"
+blender_version_min = "4.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Modeling"]
+
+[permissions]
+files = "Check linked textures and save reports where requested"

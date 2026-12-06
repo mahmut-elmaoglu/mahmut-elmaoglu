@@ -2,6 +2,10 @@
 
 Bilgisayar mühendisliği öğrencisiyim. Java, C ve C++ ile çalışıyorum. Burada komut satırında kullanabileceğin araçları ve algoritma dersindeki C çalışmalarımı paylaşıyorum.
 
+## Blender eklentisi: PropCheck
+
+- **[PropCheck](propcheck/)** · Oyun modellerini dışa aktarmadan önce UV, ölçek, üçgen bütçesi ve eksik dokuları denetler. [Kurulum ZIP’i](propcheck/dist/propcheck-1.0.0.zip?raw=1)
+
 ## Komut satırında kullanabileceğin araçlar
 
 - **[Not ortalaması hesaplayıcı](https://github.com/mahmut-elmaoglu/komut-satiri-araclari/tree/main/not-ortalamasi)** · Java. Derslerini, kredilerini ve notlarını bir tabloya yazıp dönem ortalamanı 100 üzerinden hesaplayabilirsin.

@@ -22,7 +22,7 @@ Bir kontrol raporu, motor uyumluluğunun garantisi değildir. UV çakışması, 
 
 ## Doğrulama
 
-Blender 4.3.2'de paket sıfırdan kuruldu. Boş sahne, eksik harici doku, UV, metre dönüşümü, dönüş/ölçek ve üçgen bütçesi test edildi. JSON ve CSV çıktıları Blender'ın kendi operatörüyle yazılıp tekrar okundu. Ayrıca beş gerçek ABYSS Cargo Bay GLB'si Blender'a aktarılıp tarandı; modellerin beklenen üçgen sayıları eşleşti ve gömülü dokular yanlışlıkla eksik sayılmadı. ABYSS modelleri bu eklentiye dahil değildir.
+Paket Blender 4.3.2 ve Windows üzerinde Blender 5.3.0’da (02f0899d78e3) ayrı test profillerine kuruldu. Boş sahne, eksik harici doku, UV, metre dönüşümü, dönüş/ölçek ve üçgen bütçesi test edildi. JSON ve CSV çıktıları Blender'ın kendi operatörüyle yazılıp tekrar okundu. Ayrıca beş gerçek ABYSS Cargo Bay GLB'si Blender'a aktarılıp tarandı; modellerin beklenen üçgen sayıları eşleşti ve gömülü dokular yanlışlıkla eksik sayılmadı. ABYSS modelleri bu eklentiye dahil değildir.
 
 Kaynak kodu değiştirdiğinde paketi yeniden oluştur:
 
@@ -39,6 +39,6 @@ blender --background --python-exit-code 1 --python tests/test_blender.py
 
 ## English at a glance
 
-A read-only mesh preflight tool for game props. Audit triangle counts, UVs, material slots, missing disk textures and export transforms; export JSON or CSV. Install the ZIP from disk and open **N → PropCheck** in Object Mode. Built for Blender 4.3+; tested on 4.3.2.
+A read-only mesh preflight tool for game props. Audit triangle counts, UVs, material slots, missing disk textures and export transforms; export JSON or CSV. Install the ZIP from disk and open **N → PropCheck** in Object Mode. Built for Blender 4.3+; tested on 4.3.2 and Blender 5.3.0 on Windows.
 
 Source license: [GPL-3.0-or-later](extension/LICENSE).
